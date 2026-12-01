@@ -1,15 +1,17 @@
-name: Pipeline Test
+name: RAG Pipeline Test
 
 on:
   push:
 
 jobs:
-  build:
+  test:
+
     runs-on: self-hosted
 
     steps:
 
       - uses: actions/checkout@v4
 
-      - name: Run App
-        run: python app.py
+      - name: Verify Runner
+        run: |
+          echo Runner Working
