@@ -18,5 +18,6 @@ response = requests.post(
     }
 )
 
+print("Answer:", answer)
 print("Status:", response.status_code)
 print("Response:", response.text)
