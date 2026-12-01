@@ -1,4 +1,4 @@
-name: RAG Pipeline Testing
+name: RAG Pipeline Test
 
 on:
   push:
