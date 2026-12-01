@@ -1,5 +1,6 @@
+print("STARTING APP")
 import pyodbc
-
+print("PYODBC IMPORTED")
 try:
     conn = pyodbc.connect(
         "Driver={SQL Server};"
