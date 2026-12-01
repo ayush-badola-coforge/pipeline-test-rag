@@ -1,4 +1,4 @@
-name: RAG Pipeline Testing
+name: RAG Pipeline Test
 
 on:
   push:
@@ -16,7 +16,7 @@ jobs:
         shell: powershell
         continue-on-error: true
         run: |
-          python app.py *> output.log
+          python app.py > output.log 2>&1
 
       - name: Query RAG
         run: |
