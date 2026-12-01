@@ -18,6 +18,7 @@ response = requests.post(
     }
 )
 
+data = response.json()
 print("Answer:", data["answer"])
 print("Status:", response.status_code)
 print("Response:", response.text)
