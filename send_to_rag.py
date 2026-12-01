@@ -3,16 +3,20 @@ import requests
 with open("output.log", "r", encoding="utf-8") as f:
     error = f.read()
 
+print("Length:", len(error))
+print("Content:")
+print(repr(error))
+
 print("===== ERROR SENT TO RAG =====")
-print(error)
+print(repr(error))
 print("=============================")
 
 response = requests.post(
-    "http://127.0.0.1:8000/api/incidents/solve",
+    "http://localhost:8000/incidents/solve",
     json={
         "error_message": error
     }
 )
 
-print(response.status_code)
-print(response.json())
+print("Status:", response.status_code)
+print("Response:", response.text)

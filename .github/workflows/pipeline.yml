@@ -1,4 +1,4 @@
-name: RAG Pipeline Test
+name: RAG Pipeline Testing
 
 on:
   push:
@@ -21,7 +21,9 @@ jobs:
       - name: Show Log
         shell: powershell
         run: |
+          Write-Host "===== OUTPUT.LOG ====="
           Get-Content output.log
+          Write-Host "======================"
 
       - name: Query RAG
         run: |
