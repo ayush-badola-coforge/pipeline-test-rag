@@ -12,6 +12,5 @@ jobs:
 
       - uses: actions/checkout@v4
 
-      - name: Verify Runner
-        run: |
-          echo Runner Working
+      - name: Run Application
+        run: python app.py
