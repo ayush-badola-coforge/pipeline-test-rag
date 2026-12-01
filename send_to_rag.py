@@ -1,6 +1,6 @@
 import requests
 
-with open("output.log", "r", encoding="utf-8") as f:
+with open("output.log", "r", encoding="utf-16") as f:
     error = f.read()
 
 print("Length:", len(error))
