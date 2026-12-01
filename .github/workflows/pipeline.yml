@@ -12,5 +12,12 @@ jobs:
 
       - uses: actions/checkout@v4
 
-      - name: Run Application
-        run: python app.py
+      - name: Run App
+        shell: powershell
+        continue-on-error: true
+        run: |
+          python app.py *> output.log
+
+      - name: Query RAG
+        run: |
+          python send_to_rag.py
