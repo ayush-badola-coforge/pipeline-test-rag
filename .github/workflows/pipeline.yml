@@ -18,6 +18,11 @@ jobs:
         run: |
           python app.py > output.log 2>&1
 
+      - name: Show Log
+        shell: powershell
+        run: |
+          Get-Content output.log
+
       - name: Query RAG
         run: |
           python send_to_rag.py
