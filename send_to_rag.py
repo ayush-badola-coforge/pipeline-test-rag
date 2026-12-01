@@ -12,7 +12,7 @@ print(repr(error))
 print("=============================")
 
 response = requests.post(
-    "http://localhost:8000/incidents/solve",
+    "http://127.0.0.1:8000/api/incidents/solve",
     json={
         "error_message": error
     }
